@@ -126,7 +126,7 @@ function DepthCarousel({ items, label, onExpand }) {
       className="depth-carousel"
       role="region"
       aria-roledescription="carousel"
-      aria-label={`${label} screenshots`}
+      aria-label={`${label} gallery`}
       tabIndex={0}
       onKeyDown={onKeyDown}
       onPointerDown={onPointerDown}
@@ -144,29 +144,30 @@ function DepthCarousel({ items, label, onExpand }) {
             className="depth-carousel-card"
             ref={(node) => { cardRefs.current[index] = node }}
             key={item.src}
-            aria-label={`Expand ${label} image ${index + 1} of ${data.length}`}
+            aria-label={`${item.type === 'video' ? 'Play' : 'Expand'} ${label} ${item.type === 'video' ? 'video' : 'image'} ${index + 1} of ${data.length}`}
             aria-hidden={active !== index}
             tabIndex={active === index ? 0 : -1}
             onClick={() => onExpand(index)}
           >
-            <img src={item.src} alt={item.alt} loading="lazy" decoding="async" draggable="false" />
+            <img src={item.poster || item.src} alt={item.alt} loading="lazy" decoding="async" draggable="false" />
             <span className="depth-carousel-shade" aria-hidden="true" />
+            {item.type === 'video' && <span className="depth-carousel-video-label" aria-hidden="true">▶ Play video</span>}
           </button>
         ))}
       </div>
 
-      <button type="button" className="depth-carousel-arrow depth-carousel-prev" onClick={() => step(-1)} aria-label={`Previous ${label} image`}>&#10094;</button>
-      <button type="button" className="depth-carousel-arrow depth-carousel-next" onClick={() => step(1)} aria-label={`Next ${label} image`}>&#10095;</button>
+      <button type="button" className="depth-carousel-arrow depth-carousel-prev" onClick={() => step(-1)} aria-label={`Previous ${label} item`}>&#10094;</button>
+      <button type="button" className="depth-carousel-arrow depth-carousel-next" onClick={() => step(1)} aria-label={`Next ${label} item`}>&#10095;</button>
 
       <div className="depth-carousel-footer">
-        <div className="depth-carousel-dots" aria-label="Choose screenshot">
+        <div className="depth-carousel-dots" aria-label="Choose gallery item">
           {data.map((_, index) => (
             <button
               type="button"
               key={index}
               className={`depth-carousel-dot${active === index ? ' active' : ''}`}
               onClick={() => goTo(index)}
-              aria-label={`Show ${label} image ${index + 1}`}
+              aria-label={`Show ${label} item ${index + 1}`}
               aria-current={active === index ? 'true' : undefined}
             />
           ))}

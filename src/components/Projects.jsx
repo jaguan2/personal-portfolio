@@ -6,22 +6,15 @@ import deftechlearnImage from '../assets/deftechlearn.png'
 import deftechpodImage from '../assets/deftechpod.png'
 import dtlOrganizationsImage from '../assets/dtlorganizations.png'
 import pokeSqlPractice from '../assets/pokesql-practice.webp'
-import pokeSqlDailyChallenge from '../assets/pokesql-daily-challenge.webp'
-import pokeSqlExercise from '../assets/pokesql-exercise.webp'
-import pokeSqlSafari from '../assets/pokesql-safari.webp'
+import pokeSqlBallThrow from '../assets/pokesql-ball-throw.webm'
+import pokeSqlBallThrowPoster from '../assets/pokesql-ball-throw-poster.webp'
 import pokeSqlSafariEncounter from '../assets/pokesql-safari-encounter.webp'
 import pokeSqlPokedex from '../assets/pokesql-pokedex.webp'
-import pokeSqlAchievements from '../assets/pokesql-achievements.webp'
 import tasknookLoft from '../assets/tasknook-loft.webp'
 import tasknookCommonRoom from '../assets/tasknook-common-room.webp'
-import tasknookLibrary from '../assets/tasknook-library.webp'
 import tasknookTasks from '../assets/tasknook-tasks.webp'
 import tasknookFocusTimer from '../assets/tasknook-focus-timer.webp'
-import tasknookHolidayHearth from '../assets/tasknook-holiday-hearth.webp'
-import tasknookCharacterCustomization from '../assets/tasknook-character-customization.webp'
 import tasknookCharacterOutfits from '../assets/tasknook-character-outfits.webp'
-import tasknookCharacterModels from '../assets/tasknook-character-models.webp'
-import tasknookCharacterSeated from '../assets/tasknook-character-seated.webp'
 import coffeeBranch from '../assets/coffee-branch.svg'
 import coffeeSprig from '../assets/coffee-sprig.svg'
 import leafLine from '../assets/leaf-line.svg'
@@ -52,20 +45,15 @@ const projects = [
     eyebrow: 'Cozy Full-Stack Task Tracker',
     title: 'TaskNook',
     technologies: 'React • Three.js • Flask • SQLite',
-    description: 'TaskNook is a customizable productivity app with tasks, recurring routines, and Pomodoro timers. Create an isometric workspace with 3D furniture you can move, resize, and recolor, then save your layout for your next focus session.',
+    description: 'A desktop productivity app combining task management and focus sessions with a customizable isometric workspace.',
     link: 'https://github.com/jaguan2/TaskNook',
     linkType: 'github',
     media: [
-      { type: 'image', src: tasknookLoft, alt: "TaskNook loft at night with a desk, sofa, reading chair and bed" },
-      { type: 'image', src: tasknookTasks, alt: "TaskNook task panel open beside the nighttime loft" },
-      { type: 'image', src: tasknookFocusTimer, alt: "TaskNook focus timer panel open beside the loft" },
-      { type: 'image', src: tasknookCommonRoom, alt: "TaskNook Common Cottage with seated characters and the shared-room chat panel open" },
-      { type: 'image', src: tasknookLibrary, alt: "TaskNook Grand Library with tall shelves, arched windows and shared tables" },
-      { type: 'image', src: tasknookCharacterOutfits, alt: "TaskNook profile panel showing saved outfits beside a cottage lounge" },
-      { type: 'image', src: tasknookCharacterCustomization, alt: "TaskNook character closeup with ponytails, an orange top, green trousers and a backpack" },
-      { type: 'image', src: tasknookCharacterModels, alt: "Twelve TaskNook standing character presets with varied hairstyles and outfits" },
-      { type: 'image', src: tasknookCharacterSeated, alt: "Twelve TaskNook character presets in different seated poses" },
-      { type: 'image', src: tasknookHolidayHearth, alt: "TaskNook winter lounge with a fireplace, decorated tree and conversation seating" }
+      { type: 'image', src: tasknookLoft, alt: "TaskNook loft at night with a desk, sofa, reading chair and bed", title: 'A workspace of your own', caption: 'Arrange, resize, and recolor Three.js-rendered furniture in an isometric room. Save the layout for your next focus session.' },
+      { type: 'image', src: tasknookTasks, alt: "TaskNook task panel open beside the nighttime loft", title: 'Plan tasks and recurring routines', caption: 'Organize tasks with durations, priorities, deadlines, and daily routines. React task controls connect to Flask APIs backed by SQLite.' },
+      { type: 'image', src: tasknookFocusTimer, alt: "TaskNook focus timer beside the nighttime loft", title: 'Keep focus time in view', caption: 'Keep the timer and task list beside your workspace. Focus sessions, Pomodoro rounds, and an open-ended stopwatch support different ways of working.' },
+      { type: 'image', src: tasknookCommonRoom, alt: "TaskNook Common Cottage with seated characters and the room chat panel open", title: 'Take a break in the Common Cottage', caption: 'Visit a common room populated by simulated local characters, with seating and chat alongside the task and timer controls.' },
+      { type: 'image', src: tasknookCharacterOutfits, alt: "TaskNook profile panel showing saved outfits beside a cottage lounge", title: 'Save a personal look', caption: 'Customize a character and keep saved outfits in the profile panel to switch between looks.' }
     ]
   },
   {
@@ -77,13 +65,10 @@ const projects = [
     link: 'https://github.com/jaguan2/poke-sql',
     linkType: 'github',
     media: [
-      { type: 'image', src: pokeSqlPractice, alt: 'PokéSQL query workspace in the red Poké Ball theme, with a six-species Kanto team query, sprite and stat results, and Poké Radio', title: 'A SQL playground for the Pokédex', caption: 'Explore 1,025 species with a schema-aware SQL editor, saved queries, and illustrated results. SQLite runs in a Web Worker, while database changes and drafts persist locally.' },
-      { type: 'image', src: pokeSqlSafari, alt: 'PokéSQL Safari Zone in the dark green Dusk Ball theme, with a walking trainer, forest map, sparkling grass, and encounter field guide', title: 'Explore the Safari Zone', caption: 'Walk through themed habitats and encounter wild Pokémon. A daily featured area, weather-weighted encounters, and a field guide turn SQL practice into an exploration game.' },
-      { type: 'image', src: pokeSqlSafariEncounter, alt: 'PokéSQL Safari encounter with Tangela in the purple Master Ball theme, showing a battle scene and a SELECT and WHERE catch assignment', title: 'Make the catch with SQL', caption: 'Complete a SQL assignment to catch an encountered Pokémon, from filtering a species to joining its types and abilities. Only a correct result registers a discovery; grading uses an isolated original database.' },
-      { type: 'image', src: pokeSqlPokedex, alt: 'PokéSQL personal Pokédex in the pink Heal Ball theme, with searchable Charizard, Pikachu, and Lucario collection cards', title: 'Build a personal Pokédex', caption: 'Daily mysteries, random practice, and Safari catches contribute to one collection. Search and filter discoveries, inspect species details, and keep progress even when the practice database is reset.' },
-      { type: 'image', src: pokeSqlAchievements, alt: 'PokéSQL achievements in the dark Ultra Ball theme, with overall collection milestones and generation progress including 12 of 151 Kanto species', title: 'Track collection achievements', caption: 'Earn milestones for overall, generation, and type collections. Progress counts unique species, with goals drawn from the original dataset so practice edits and repeat catches cannot inflate achievements.' },
-      { type: 'image', src: pokeSqlDailyChallenge, alt: 'PokéSQL daily mystery in the blue Dive Ball theme, with three SQL guesses and colored type, generation, height, and weight clues', title: 'Solve the daily mystery', caption: 'Use SQL and trait comparisons to identify a hidden Pokémon. Daily and random rounds save their drafts and guesses locally, with solved species joining the personal Pokédex.' },
-      { type: 'image', src: pokeSqlExercise, alt: 'PokéSQL completed Mega Charizard types challenge in the Great Ball theme, with a four-table JOIN and Fire, Dragon, and Flying results', title: 'Practice with guided challenges', caption: 'Work through 15 graded SQL exercises with hints and worked answers. The expanded dataset links species to Mega and regional forms; this challenge joins four tables to compare Mega Charizard types.' }
+      { type: 'image', src: pokeSqlSafariEncounter, alt: 'PokéSQL Safari encounter with Caterpie in the dark Ultra Ball theme, showing a trainer battle scene and a SELECT and WHERE catch assignment', title: 'Make the catch with SQL', caption: 'Complete a SQL assignment to catch an encountered Pokémon, from filtering a species to joining its types and abilities. Only a correct result registers a discovery; grading uses an isolated original database.' },
+      { type: 'video', src: pokeSqlBallThrow, poster: pokeSqlBallThrowPoster, mimeType: 'video/webm', alt: 'PokéSQL trainer throws a Poké Ball to catch Caterpie after a correct SQL answer', title: 'A correct query makes the catch', caption: 'Watch the trainer throw a Poké Ball after solving a Safari SQL assignment.' },
+      { type: 'image', src: pokeSqlPractice, alt: 'PokéSQL SQL workspace in the purple Master Ball theme, with a six-species Kanto team query, sprite and stat results, and Poké Radio', title: 'A SQL playground for the Pokédex', caption: 'Explore 1,025 species with a schema-aware SQL editor, saved queries, and illustrated results. SQLite runs in a Web Worker, while database changes and drafts persist locally.' },
+      { type: 'image', src: pokeSqlPokedex, alt: 'PokéSQL personal Pokédex in the pink Heal Ball theme, with searchable collection cards including Ampharos, Mew, Mewtwo, Eevee, and Lapras', title: 'Build a personal Pokédex', caption: 'Daily mysteries, random practice, and Safari catches contribute to one collection. Search and filter discoveries, inspect species details, and keep progress even when the practice database is reset.' }
     ]
   }
 ]
@@ -273,8 +258,8 @@ function Projects() {
               {(() => {
                 const shot = lightbox.gallery[lightbox.index]
                 return shot.type === 'video' ? (
-                  <video key={shot.src} autoPlay loop muted playsInline controls aria-label={shot.alt}>
-                    <source src={shot.src} type="video/mp4" />
+                  <video key={shot.src} poster={shot.poster} preload="metadata" playsInline controls aria-label={shot.alt}>
+                    <source src={shot.src} type={shot.mimeType || 'video/mp4'} />
                   </video>
                 ) : (
                   <img src={shot.src} alt={shot.alt} decoding="async" />

@@ -8,7 +8,7 @@ function Navbar() {
   const menuBtnRef = useRef(null)
 
   useEffect(() => {
-    const sections = ['header', 'about', 'experience', 'skills', 'projects', 'other-works']
+    const sections = ['header', 'about', 'experience', 'projects', 'other-works', 'skills']
     const elements = sections.map((id) => document.getElementById(id)).filter(Boolean)
     const visible = new Map()
     const observer = new IntersectionObserver((entries) => {
@@ -52,9 +52,9 @@ function Navbar() {
             <li><a href="#header" className={activeSection === 'header' ? 'active' : ''} onClick={handleNavClick}>Home</a></li>
             <li><a href="#about" className={activeSection === 'about' ? 'active' : ''} onClick={handleNavClick}>About</a></li>
             <li><a href="#experience" className={activeSection === 'experience' ? 'active' : ''} onClick={handleNavClick}>Experience</a></li>
-            <li><a href="#skills" className={activeSection === 'skills' ? 'active' : ''} onClick={handleNavClick}>Skills</a></li>
             <li><a href="#projects" className={activeSection === 'projects' ? 'active' : ''} onClick={handleNavClick}>Featured Work</a></li>
-            <li><a href="#other-works" className={activeSection === 'other-works' ? 'active' : ''} onClick={handleNavClick}>Other Works</a></li>
+            <li><a href="#other-works" className={activeSection === 'other-works' ? 'active' : ''} onClick={handleNavClick}>More Projects</a></li>
+            <li><a href="#skills" className={activeSection === 'skills' ? 'active' : ''} onClick={handleNavClick}>Skills</a></li>
           </ul>
 
           <ThemeToggle />

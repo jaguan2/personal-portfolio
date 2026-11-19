@@ -39,7 +39,7 @@ const menu = [
         title: 'Personal Portfolio',
         ingredients: 'React • Vite • JavaScript • CSS • GitHub Pages',
         description:
-          'Right here! A place where I document and share my journey in computer science and more. Cheers!',
+          'A personal space to share my work and interests, built with React and Vite. Features responsive layouts, light and dark themes, and keyboard-accessible project galleries.',
         link: 'https://github.com/jaguan2/personal-portfolio',
         drink: 'matcha'
       },
@@ -47,7 +47,7 @@ const menu = [
         title: 'Soob Corner',
         ingredients: 'React • TypeScript • Vite • Tailwind CSS • YouTube IFrame API',
         description:
-          'A study app featuring Soobin from TXT. Random project inspired from me watching his vlogs / livestreams while studying for finals.',
+          'Inspired by watching Soobin from TXT while studying for finals, this React and TypeScript app combines YouTube video playback with a Pomodoro timer, task checklist, and locally saved study progress.',
         link: 'https://github.com/jaguan2/studywithsoobin',
         drink: 'coldbrew'
       },
@@ -180,8 +180,8 @@ function OtherWorks() {
 
           <header className="menu-header">
             <h2 className="menu-title">
-              <span className="menu-title-a">Other</span>{' '}
-              <span className="menu-title-b">Works</span>
+              <span className="menu-title-a">More</span>{' '}
+              <span className="menu-title-b">Projects</span>
             </h2>
             <p className="menu-subtitle">A few more things off the menu</p>
           </header>

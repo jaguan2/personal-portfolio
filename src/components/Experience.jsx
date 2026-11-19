@@ -27,13 +27,9 @@ const experiences = [
     location: 'Tampa, FL',
     period: 'March 2025 – July 2026',
     details: [
-      'Led full-stack development of two production B2B SaaS platforms, building features across React, Flask REST APIs, PostgreSQL, and AWS.',
-      'Built reusable React components supporting filtering, debounced search, pagination, and role-based views, with TanStack Query for server-state management.',
-      'Developed Flask REST APIs and SQLAlchemy queries powering an admin dashboard tracking user growth, trials, subscriptions, and opportunity volume.',
-      'Built an AWS Lambda/EventBridge pipeline processing 1,000+ contract notices daily with automated scoring, tagging, and classification.',
-      'Implemented Auth0 authentication, JWT validation, and role-based authorization across Flask APIs and application workflows.',
-      'Developed OpenAI-powered workflows for opportunity matching, executive reports, and content analysis.',
-      'Leveraged AI coding agents (Claude Code, OpenAI Codex) to iteratively implement, test, debug, and refine code through automated feedback loops.'
+      'Led full-stack development of two defense-tech SaaS platforms, building backend APIs and PostgreSQL databases to help companies discover government contracting opportunities.',
+      'Built AWS Lambda and EventBridge pipelines processing 1,000+ contract notices daily, with automated scoring, tagging, and classification.',
+      'Developed AI-powered opportunity matching and reports with OpenAI, alongside integrations for subscription billing, cloud storage, and customer engagement.'
     ]
   },
   {
@@ -42,9 +38,8 @@ const experiences = [
     location: 'Warner Robins, GA',
     period: 'June 2024 – July 2024',
     details: [
-      'Led backend development of a management platform centralizing project metrics and sprint tracking across 10+ engineering projects.',
-      'Developed Flask REST APIs using SQLAlchemy and PostgreSQL; containerized the database with Docker for a platform designed to support 300+ engineers.',
-      'Collaborated across three Agile sprints using Jira and Figma to plan, develop, and deliver application features.'
+      'Served as Backend Lead within an 8-person team, developing a management platform centralizing project metrics and sprint tracking across 10+ engineering projects.',
+      'Developed REST APIs with Flask and SQLAlchemy, and containerized PostgreSQL with Docker to support deployment for 300+ engineers.'
     ],
     credential: { label: 'Secret security clearance', date: 'Granted: July 2024' }
   },
@@ -72,7 +67,7 @@ function Experience() {
         <img className="float-icon night-decor star-2" src={sparkle} alt="" aria-hidden="true" />
       </div>
       <div className="container">
-        <h1>Education &amp; Experiences</h1>
+        <h1>Experiences</h1>
         <div className="experience-timeline">
           {experiences.map((exp, index) => {
             const isEducation = exp.kind === 'Education'

@@ -104,9 +104,9 @@ function App() {
         <SectionDivider />
         <About />
         <Experience />
-        <Skills />
         <Projects />
         <OtherWorks />
+        <Skills />
         <SectionDivider />
         <Quote />
       </main>
