@@ -5,7 +5,13 @@ import dtlOpportunitiesImage from '../assets/dtlopportunities.png'
 import deftechlearnImage from '../assets/deftechlearn.png'
 import deftechpodImage from '../assets/deftechpod.png'
 import dtlOrganizationsImage from '../assets/dtlorganizations.png'
-import twitterFeelImage from '../assets/TwitterFeel.JPG'
+import pokeSqlPractice from '../assets/pokesql-practice.webp'
+import pokeSqlDailyChallenge from '../assets/pokesql-daily-challenge.webp'
+import pokeSqlExercise from '../assets/pokesql-exercise.webp'
+import pokeSqlSafari from '../assets/pokesql-safari.webp'
+import pokeSqlSafariEncounter from '../assets/pokesql-safari-encounter.webp'
+import pokeSqlPokedex from '../assets/pokesql-pokedex.webp'
+import pokeSqlAchievements from '../assets/pokesql-achievements.webp'
 import tasknookLoft from '../assets/tasknook-loft.webp'
 import tasknookCommonRoom from '../assets/tasknook-common-room.webp'
 import tasknookLibrary from '../assets/tasknook-library.webp'
@@ -28,8 +34,8 @@ const projects = [
     id: 0,
     eyebrow: 'Professional Work',
     title: 'DefTechLink',
-    technologies: 'Python • Flask • SQLAlchemy • PostgreSQL • AWS Lambda • Auth0 • Stripe',
-    description: 'DefTechLink helps technology companies discover government contracting opportunities. I built backend APIs, cloud infrastructure, and data pipelines for two production SaaS platforms, including an AWS pipeline that processed 1,000+ contract notices daily.',
+    technologies: 'React • TanStack Query • Flask • SQLAlchemy • PostgreSQL • AWS • Auth0',
+    description: 'DefTechLink helps technology companies discover government contracting opportunities. I led development of two production B2B SaaS platforms, working on React interfaces, Flask APIs, PostgreSQL databases, and AWS infrastructure. This included dashboard metrics, filtering and search, role-based views, and a pipeline processing 1,000+ contract notices daily.',
     link: 'https://deftechlink.com',
     linkType: 'external',
     media: [
@@ -45,8 +51,8 @@ const projects = [
     id: 1,
     eyebrow: 'Cozy Full-Stack Task Tracker',
     title: 'TaskNook',
-    technologies: 'React • Tailwind CSS • Framer Motion • Flask • SQLAlchemy • Alembic • SQLite • Web Audio API • PyInstaller',
-    description: 'TaskNook is a cozy customizable task tracker that intends to provide every user with an ideal working condition. Customize your work environment, from a rainy window to sunny day. Connect with friends, share your activity and stay motivated together.',
+    technologies: 'React • Three.js • Flask • SQLite',
+    description: 'TaskNook is a customizable productivity app with tasks, recurring routines, and Pomodoro timers. Create an isometric workspace with 3D furniture you can move, resize, and recolor, then save your layout for your next focus session.',
     link: 'https://github.com/jaguan2/TaskNook',
     linkType: 'github',
     media: [
@@ -64,13 +70,21 @@ const projects = [
   },
   {
     id: 2,
-    eyebrow: 'Sentiment Analysis',
-    title: 'TwitterFeel',
-    technologies: 'Python • TensorFlow • Pandas • NumPy • Hugging Face',
-    description: 'TwitterFeel explores the relationship between social media and mental health through emotional patterns in a user\'s tweets. The project combines sentiment and emotion analysis with models that use a sequence of previous tweets to predict the emotion of the next post.',
-    link: 'https://github.com/jaguan2/twitterFeel',
+    eyebrow: 'SQL Learning & Exploration',
+    title: 'PokéSQL',
+    technologies: 'React • TypeScript • SQLite • WebAssembly • Python • Electron',
+    description: 'PokéSQL is an interactive app that lets you practice SQL using Pokémon data. Explore over 1,000 Pokémon, work through guided challenges, and solve daily mysteries. You can also wander through Safari zones, where completing SQL tasks lets you catch Pokémon, fill up your Pokédex, and earn achievements. Available on the web and as an offline Windows app.',
+    link: 'https://github.com/jaguan2/poke-sql',
     linkType: 'github',
-    media: { type: 'image', src: twitterFeelImage, alt: 'TwitterFeel confusion matrices comparing model evaluation results' }
+    media: [
+      { type: 'image', src: pokeSqlPractice, alt: 'PokéSQL query workspace in the red Poké Ball theme, with a six-species Kanto team query, sprite and stat results, and Poké Radio', title: 'A SQL playground for the Pokédex', caption: 'Explore 1,025 species with a schema-aware SQL editor, saved queries, and illustrated results. SQLite runs in a Web Worker, while database changes and drafts persist locally.' },
+      { type: 'image', src: pokeSqlSafari, alt: 'PokéSQL Safari Zone in the dark green Dusk Ball theme, with a walking trainer, forest map, sparkling grass, and encounter field guide', title: 'Explore the Safari Zone', caption: 'Walk through themed habitats and encounter wild Pokémon. A daily featured area, weather-weighted encounters, and a field guide turn SQL practice into an exploration game.' },
+      { type: 'image', src: pokeSqlSafariEncounter, alt: 'PokéSQL Safari encounter with Tangela in the purple Master Ball theme, showing a battle scene and a SELECT and WHERE catch assignment', title: 'Make the catch with SQL', caption: 'Complete a SQL assignment to catch an encountered Pokémon, from filtering a species to joining its types and abilities. Only a correct result registers a discovery; grading uses an isolated original database.' },
+      { type: 'image', src: pokeSqlPokedex, alt: 'PokéSQL personal Pokédex in the pink Heal Ball theme, with searchable Charizard, Pikachu, and Lucario collection cards', title: 'Build a personal Pokédex', caption: 'Daily mysteries, random practice, and Safari catches contribute to one collection. Search and filter discoveries, inspect species details, and keep progress even when the practice database is reset.' },
+      { type: 'image', src: pokeSqlAchievements, alt: 'PokéSQL achievements in the dark Ultra Ball theme, with overall collection milestones and generation progress including 12 of 151 Kanto species', title: 'Track collection achievements', caption: 'Earn milestones for overall, generation, and type collections. Progress counts unique species, with goals drawn from the original dataset so practice edits and repeat catches cannot inflate achievements.' },
+      { type: 'image', src: pokeSqlDailyChallenge, alt: 'PokéSQL daily mystery in the blue Dive Ball theme, with three SQL guesses and colored type, generation, height, and weight clues', title: 'Solve the daily mystery', caption: 'Use SQL and trait comparisons to identify a hidden Pokémon. Daily and random rounds save their drafts and guesses locally, with solved species joining the personal Pokédex.' },
+      { type: 'image', src: pokeSqlExercise, alt: 'PokéSQL completed Mega Charizard types challenge in the Great Ball theme, with a four-table JOIN and Fire, Dragon, and Flying results', title: 'Practice with guided challenges', caption: 'Work through 15 graded SQL exercises with hints and worked answers. The expanded dataset links species to Mega and regional forms; this challenge joins four tables to compare Mega Charizard types.' }
+    ]
   }
 ]
 

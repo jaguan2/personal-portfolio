@@ -62,32 +62,27 @@ const skillsData = [
   {
     category: 'Languages',
     icon: 'code',
-    skills: ['Python', 'JavaScript', 'TypeScript', 'Java', 'C++', 'C', 'HTML/CSS', 'SQL']
+    skills: ['JavaScript', 'TypeScript', 'Python', 'SQL', 'Java', 'C++']
+  },
+  {
+    category: 'Frontend',
+    icon: 'layers',
+    skills: ['React', 'HTML/CSS', 'Tailwind CSS', 'MUI']
   },
   {
     category: 'Backend & APIs',
     icon: 'server',
-    skills: ['REST APIs', 'OpenAI', 'Auth0 (JWT/OAuth)', 'Stripe', 'QuickBooks', 'Mailchimp']
+    skills: ['Flask', 'SQLAlchemy', 'Node.js', 'REST APIs', 'Auth0', 'JWT/OAuth']
   },
   {
-    category: 'Databases',
-    icon: 'database',
-    skills: ['PostgreSQL', 'MySQL', 'SQLite']
-  },
-  {
-    category: 'Frameworks & Libraries',
-    icon: 'layers',
-    skills: ['React', 'Flask', 'FastAPI', 'SQLAlchemy', 'Node.js', 'Express', 'Tailwind CSS', 'MUI', 'Bootstrap']
-  },
-  {
-    category: 'Cloud & DevOps',
+    category: 'Cloud & Databases',
     icon: 'cloud',
-    skills: ['AWS Lambda · EventBridge', 'AWS RDS · S3 · EC2', 'AWS IAM · CloudWatch', 'Docker', 'CI/CD · GitHub Actions']
+    skills: ['AWS Lambda · EventBridge', 'AWS RDS · S3 · EC2', 'AWS CloudWatch · IAM', 'PostgreSQL', 'MySQL', 'SQLite']
   },
   {
-    category: 'Development Tools',
+    category: 'Tools & Testing',
     icon: 'tool',
-    skills: ['pytest', 'Playwright', 'Git/GitHub', 'Linux', 'Jira', 'Figma', 'Notion']
+    skills: ['Git', 'Docker', 'GitHub Actions', 'Vitest', 'pytest', 'Playwright', 'Linux']
   }
 ]
 

@@ -2,8 +2,10 @@
 
 `Jason_Guan_Master_Resume.tex` is the full resume bank: the existing work experience,
 education, certification, and skills, followed by ten selectable project entries.
-Its PDF is three pages. The original `Jason_Guan_Resume.tex`, its PDF, and the
-website's downloadable resume are preserved.
+Its PDF is three pages. `Jason_Guan_Resume.tex` and the default tailored selection
+use TaskNook and PokeSQL for general software engineering applications. The
+website's downloadable `src/assets/Jason_Resume.pdf` matches `Jason_Guan_Resume.pdf`.
+TwitterFeel remains available in the master project bank for data/ML applications.
 
 ## Make a tailored resume
 
@@ -31,7 +33,7 @@ Experience and skills remain shared; copy the master too if you want independent
 versions of those sections.
 
 The master uses separate title and technology lines. Tailored versions use compact,
-wrapping headings. TwitterFeel's third bullet is included only in the master by
+wrapping headings. TwitterFeel has a third bullet included only in the master by
 default; remove its surrounding `\ifMasterResume` / `\fi` to use it in tailored
 versions too.
 
@@ -39,8 +41,8 @@ versions too.
 
 | Command | Project | Evidence to highlight |
 | --- | --- | --- |
-| `\projectTaskNook` | TaskNook | Full stack, desktop delivery, interactive SVG, migrations, CI |
-| `\projectPokeSQL` | PokeSQL | TypeScript, SQL, WebAssembly, workers, persistence, offline desktop |
+| `\projectTaskNook` | TaskNook | Full stack, Three.js furniture models, isometric room editing, persistent layouts |
+| `\projectPokeSQL` | PokeSQL | Relational data, SQL grading, workers, persistence, Safari collections, offline desktop |
 | `\projectTwitterFeel` | TwitterFeel | NLP, sequence models, data preparation, evaluation methodology |
 | `\projectPurrfectPath` | Purrfect Path | Full-stack scheduling, PostgreSQL, AWS |
 | `\projectSERAPH` | SERAPH | Flask APIs, PostgreSQL, Docker, engineering management |

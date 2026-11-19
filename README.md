@@ -22,7 +22,7 @@ More views: **[screenshot gallery](docs/screenshots/README.md)** — featured pr
 
 ## 👋 About Me
 
-I'm **Jason Guan**, a Computer Science graduate from the University of South Florida and currently a Full Stack Developer Lead at [DefTechLink](https://deftechlink.com). I build backend systems, cloud infrastructure, and data pipelines — and I'm especially interested in where computer science meets cognitive science and social media mining.
+I'm **Jason Guan**, a Computer Science graduate from the University of South Florida and a full-stack developer working with React, Flask, PostgreSQL, and AWS. I led development of two production B2B SaaS platforms at [DefTechLink](https://deftechlink.com), building frontend interfaces, backend APIs, databases, and data pipelines.
 
 [Portfolio](https://jasonguan.vercel.app) · [LinkedIn](https://www.linkedin.com/in/jaguan/) · [GitHub](https://github.com/jaguan2) · [Email](mailto:tpaguan@gmail.com) · [Résumé](src/assets/Jason_Resume.pdf)
 

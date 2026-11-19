@@ -24,10 +24,9 @@ function About() {
               Computer Science in May 2025.
             </p>
             <p className="about-background">
-              My background is primarily in full-stack development and data analysis,
-              working with tools such as React, Flask, PostgreSQL, and AWS.
-              {' '}I've helped build two production B2B SaaS platforms, focusing on backend APIs,
-              databases, and AWS infrastructure.
+              My background is in full-stack development with React, Flask, PostgreSQL, and AWS.
+              {' '}I've led development of two production B2B SaaS platforms, working across
+              frontend interfaces, backend APIs, databases, and cloud infrastructure.
             </p>
             <p className="about-intent">
               As a software engineer, I want to affect people's lives in an innovative and

@@ -52,20 +52,25 @@ const menu = [
         drink: 'coldbrew'
       },
       {
-        title: 'PokéSQL',
-        ingredients: 'React • TypeScript • SQLite • WebAssembly • Python • Electron',
-        description:
-          'PokéSQL is an interactive site that lets you explore SQL using Pokémon traits. The latest update includes over one thousand Pokémon and variants, along with a variety of challenges to solve.',
-        link: 'https://github.com/jaguan2/poke-sql',
-        drink: 'latte'
-      },
-      {
         title: 'Media Grabber',
         ingredients: 'React • Node.js • Express • yt-dlp • FFmpeg • MUI',
         description:
           'An ad-free media downloader for YouTube, Instagram, and X. Paste a share link and it pulls the video or photos back down as MP4, MP3, JPG, or PNG, with quality options, progress tracking, and batch downloads zipped up in the browser.',
         link: 'https://github.com/jaguan2/media-grabber',
         drink: 'espresso'
+      }
+    ]
+  },
+  {
+    category: 'Data & Machine Learning',
+    items: [
+      {
+        title: 'TwitterFeel',
+        ingredients: 'Python • TensorFlow • Pandas • NumPy • Hugging Face',
+        description:
+          'An exploration of social media and mental health through emotional patterns in tweets, combining sentiment and emotion analysis with models that use previous tweets to predict the emotion of the next post.',
+        link: 'https://github.com/jaguan2/twitterFeel',
+        drink: 'latte'
       }
     ]
   },

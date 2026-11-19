@@ -164,20 +164,18 @@
 % PROJECT BANK: edit bullets here once; select projects near the top of this file.
 % Project dates are omitted because verified dates are not available for all entries.
 \newcommand{\projectTaskNook}{
-  \projectEntry{TaskNook}{https://github.com/jaguan2/TaskNook}{React, Flask, SQLite, Alembic, PyInstaller}
+  \projectEntry{TaskNook}{https://github.com/jaguan2/TaskNook}{React, Three.js, Flask, SQLite}
   \resumeItemListStart
-    \resumeItem{Built a desktop productivity app combining task scheduling, recurring routines, and a Pomodoro timer with a customizable isometric workspace, ambient audio, and time-of-day themes.}
-    \resumeItem{Developed an \textbf{interactive SVG room editor} with drag-and-drop furniture placement, depth sorting, and customizable floor plans.}
-    \resumeItem{Implemented database upgrades with automatic SQLite backups and regression tests; configured GitHub Actions for Vitest, pytest, migration checks, and packaged Windows smoke tests.}
+    \resumeItem{Built a full-stack productivity application combining task management, recurring routines, and Pomodoro timers with an interactive isometric workspace.}
+    \resumeItem{Developed a custom 3D room editor using Three.js, supporting drag-and-drop furniture placement, resizing, material customization, and persistent layouts.}
   \resumeItemListEnd
 }
 
 \newcommand{\projectPokeSQL}{
   \projectEntry{Pok\'eSQL}{https://github.com/jaguan2/poke-sql}{React, TypeScript, SQLite, WebAssembly, Python, Electron}
   \resumeItemListStart
-    \resumeItem{Built an interactive SQL practice application with a bundled relational dataset of 1,025 Pok\'emon, a syntax-highlighted editor, schema autocomplete, and eight guided challenges with isolated answer checking.}
-    \resumeItem{Moved SQLite query execution into a Web Worker with cancellation and timeout recovery; persisted database snapshots, query history, and challenge progress locally with IndexedDB.}
-    \resumeItem{Packaged an offline Windows desktop app with Electron and added browser and desktop checks for persistence, transactions, query interruption, and offline reload.}
+    \resumeItem{Developed an interactive SQL learning application combining query execution with Pok\'emon-themed challenges and progression.}
+    \resumeItem{Implemented SQL execution in a Web Worker with cancellation and timeout recovery, IndexedDB persistence, and offline Electron support.}
   \resumeItemListEnd
 }
 
@@ -271,20 +269,20 @@
 \resumeSubHeadingListStart
 \resumeSubheading{DefTechLink}{Tampa, FL}{Full-Stack Developer Lead}{March 2025 -- July 2026}
 \resumeItemListStart
-    \resumeItem{Led full-stack development of \textbf{two production B2B SaaS platforms} for government contracting, focusing on Flask REST APIs, PostgreSQL databases, and AWS infrastructure.}
-    \resumeItem{Designed \textbf{PostgreSQL schemas on AWS RDS} and executed database migrations across development and production environments to preserve data integrity.}
-    \resumeItem{Built an AWS Lambda and EventBridge pipeline ingesting \textbf{1,000+ contract notices daily} from global government sources, with automated scoring, tagging, and classification.}
-    \resumeItem{Built Flask APIs and SQLAlchemy aggregation queries powering an admin dashboard for \textbf{KPIs}: user growth, trials, subscriptions, and opportunity volume.}
-    \resumeItem{Implemented \textbf{Auth0 authentication, JWT validation, and role-based authorization} for Flask APIs and application workflows.}
-    \resumeItem{Integrated Stripe subscription billing and QuickBooks reconciliation, AWS S3 storage, and Mailchimp customer engagement workflows.}
-    \resumeItem{Developed \textbf{OpenAI-powered workflows} for opportunity matching, executive report generation, and automated content analysis.}
+    \resumeItem{Led full-stack development of \textbf{two production B2B SaaS platforms}, building features across React, Flask REST APIs, PostgreSQL, and AWS.}
+    \resumeItem{Built reusable \textbf{React components} supporting filtering, debounced search, pagination, and role-based views, with TanStack Query for server-state management.}
+    \resumeItem{Developed \textbf{Flask REST APIs and SQLAlchemy queries} powering an admin dashboard tracking user growth, trials, subscriptions, and opportunity volume.}
+    \resumeItem{Built an \textbf{AWS Lambda/EventBridge pipeline} processing 1,000+ contract notices daily with automated scoring, tagging, and classification.}
+    \resumeItem{Implemented \textbf{Auth0 authentication, JWT validation, and role-based authorization} across Flask APIs and application workflows.}
+    \resumeItem{Developed \textbf{OpenAI-powered workflows} for opportunity matching, executive reports, and content analysis.}
+    \resumeItem{Leveraged AI coding agents (Claude Code, OpenAI Codex) to iteratively implement, test, debug, and refine code through automated feedback loops.}
 \resumeItemListEnd
 
 \resumeSubheading{U.S. Department of the Air Force}{Warner Robins, GA}{Software Engineer Intern}{June 2024 -- July 2024}
 \resumeItemListStart
-    \resumeItem{Served as \textbf{backend lead} for a management platform centralizing project metrics and sprint tracking across \textbf{10+ engineering projects}.}
-    \resumeItem{Developed 10+ REST API endpoints using Flask, SQLAlchemy, and PostgreSQL; containerized PostgreSQL with Docker for a platform designed to support \textbf{300+ engineers}.}
-    \resumeItem{Collaborated across three Agile sprints using Jira and Figma to translate project requirements into application features.}
+    \resumeItem{Led backend development of a management platform centralizing project metrics and sprint tracking across \textbf{10+ engineering projects}.}
+    \resumeItem{Developed \textbf{Flask REST APIs} using SQLAlchemy and PostgreSQL; containerized the database with Docker for a platform designed to support \textbf{300+ engineers}.}
+    \resumeItem{Collaborated across three Agile sprints using \textbf{Jira and Figma} to plan, develop, and deliver application features.}
     \resumeItem{\textbf{U.S. Government Secret Clearance:} Granted in 2024}
 \resumeItemListEnd
 
@@ -302,11 +300,11 @@
 \section{Skills}
 \begin{itemize}[leftmargin=0.15in, label={}]
 \small{\item{
-\textbf{Languages:} Python, JavaScript, TypeScript, SQL, Java, C++, C, HTML/CSS\\
-\textbf{Frameworks \& Libraries:} React, Flask, SQLAlchemy, Node.js, Tailwind CSS, MUI\\
-\textbf{Cloud \& Data:} AWS (Lambda, EventBridge, RDS, S3, EC2, CloudWatch, IAM), PostgreSQL, MySQL, SQLite\\
-\textbf{APIs \& Security:} REST APIs, Auth0, JWT/OAuth, OpenAI, Stripe, QuickBooks\\
-\textbf{Testing \& Delivery:} Vitest, pytest, Playwright, GitHub Actions, Alembic, Docker, Git, Linux
+\textbf{Languages:} JavaScript, TypeScript, Python, SQL, Java, C++\\
+\textbf{Frontend:} React, HTML/CSS, Tailwind CSS, MUI\\
+\textbf{Backend \& APIs:} Flask, SQLAlchemy, Node.js, REST APIs, Auth0, JWT/OAuth\\
+\textbf{Cloud \& Databases:} AWS (Lambda, EventBridge, RDS, S3, EC2, CloudWatch, IAM), PostgreSQL, MySQL, SQLite\\
+\textbf{Tools \& Testing:} Git, Docker, GitHub Actions, Vitest, pytest, Playwright, Linux
 }}
 \end{itemize}
 
