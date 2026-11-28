@@ -20,33 +20,51 @@ function App() {
   const handleBrewed = useCallback(() => setBrewing(false), [])
 
   useEffect(() => {
-    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-    if (reduced) {
-      // No scroll animations — content must still be visible
-      document.querySelectorAll('.reveal').forEach((el) => el.classList.add('visible'))
-      return
+    const elements = [...document.querySelectorAll('.reveal')]
+    const motion = window.matchMedia('(prefers-reduced-motion: reduce)')
+    // Content stays visible unless this browser can run the entrance.
+    if (motion.matches || !CSS.supports('mask-image', 'linear-gradient(#000, #000)')) return
+
+    const finish = (element) => {
+      element.classList.remove('reveal', 'is-pending', 'visible')
+      observer.unobserve(element)
+    }
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(({ target, isIntersecting }) => {
+        if (!isIntersecting) return
+        target.classList.add('visible')
+        observer.unobserve(target)
+      })
+    }, { threshold: 0, rootMargin: '0px 0px -40px 0px' })
+
+    const onEnd = (event) => {
+      // Descendant hover transitions must not end a parent's reveal early.
+      if (event.propertyName === 'mask-size' && event.target.matches('.reveal.visible')) {
+        finish(event.target)
+      }
+    }
+    const onFocus = (event) => {
+      // Keyboard users should never land inside a partially clipped block.
+      elements.filter(element => element.contains(event.target)).forEach(finish)
+    }
+    const onMotionChange = () => {
+      if (motion.matches) elements.forEach(finish)
     }
 
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('visible')
-            const cleanup = () => {
-              entry.target.classList.remove('reveal', 'visible')
-              entry.target.removeEventListener('transitionend', cleanup)
-            }
-            entry.target.addEventListener('transitionend', cleanup)
-            observer.unobserve(entry.target)
-          }
-        })
-      },
-      { threshold: 0.15, rootMargin: '0px 0px -8% 0px' }
-    )
-
-    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el))
-
-    return () => observer.disconnect()
+    elements.forEach((element) => {
+      element.classList.add('is-pending')
+      observer.observe(element)
+    })
+    document.addEventListener('transitionend', onEnd)
+    document.addEventListener('focusin', onFocus)
+    motion.addEventListener('change', onMotionChange)
+    return () => {
+      observer.disconnect()
+      document.removeEventListener('transitionend', onEnd)
+      document.removeEventListener('focusin', onFocus)
+      motion.removeEventListener('change', onMotionChange)
+      elements.forEach(element => element.classList.remove('is-pending', 'visible'))
+    }
   }, [])
 
   useEffect(() => {
