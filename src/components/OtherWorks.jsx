@@ -86,6 +86,19 @@ const menu = [
         drink: 'espresso'
       }
     ]
+  },
+  {
+    category: 'Data Analysis',
+    items: [
+      {
+        title: 'Spotify Dive',
+        ingredients: 'JavaScript • Canvas • Spotify Web API • Web Workers • IndexedDB',
+        description:
+          'I felt like I could improve on Spotify Wrapped and wanted a better way to visualize my own listening data, so I made Spotify Dive! It goes deeper into your listening history with interactive line charts and animated bar charts that show how your favorite artists and songs change over time.',
+        link: 'https://github.com/jaguan2/spotify-dive',
+        drink: 'matcha'
+      }
+    ]
   }
 ]
 

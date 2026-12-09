@@ -82,7 +82,7 @@ const skillsData = [
   {
     category: 'Tools & Testing',
     icon: 'tool',
-    skills: ['Git', 'Docker', 'GitHub Actions', 'Vitest', 'pytest', 'Playwright', 'Linux']
+    skills: ['Git', 'Docker', 'GitHub Actions', 'Vitest', 'pytest', 'Playwright', 'Linux', 'Claude', 'ChatGPT']
   }
 ]
 
