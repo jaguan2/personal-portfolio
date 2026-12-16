@@ -1,5 +1,5 @@
 #experience {
-  padding: 132px 0 140px;
+  padding: 100px 0 108px;
   color: var(--text);
   position: relative;
   overflow: hidden;
@@ -236,7 +236,7 @@
       0 14px 28px rgba(46, 39, 33, 0.13),
       0 34px 60px rgba(46, 39, 33, 0.13);
     border-left-color: var(--leaf-strong);
-    border-left-width: 6px;
+    border-left-width: 4px;
   }
 }
 
@@ -311,6 +311,7 @@
 }
 
 .experience-details li {
+  max-width: 90ch;
   color: var(--text-body);
   font-size: 0.95rem;
   line-height: 1.7;

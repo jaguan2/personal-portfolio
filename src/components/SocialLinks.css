@@ -48,9 +48,10 @@
 
 @media (max-width: 1100px) {
   .social-links {
-    left: max(12px, env(safe-area-inset-left));
+    position: static;
+    left: auto;
     top: auto;
-    bottom: max(14px, env(safe-area-inset-bottom));
+    bottom: auto;
     transform: none;
     flex-direction: row;
     gap: 2px;
@@ -86,3 +87,6 @@
     transform: none;
   }
 }
+
+#footer .social-links a:focus-visible { outline-color: var(--accent-strong); }
+[data-theme='dark'] #footer .social-links a:focus-visible { outline-color: var(--text); }

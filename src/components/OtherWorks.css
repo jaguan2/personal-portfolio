@@ -219,6 +219,7 @@
 }
 
 .menu-item-desc {
+  max-width: 76ch;
   margin-top: 6px;
   color: var(--text-muted);
   font-size: 0.92rem;

@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import gsap from 'gsap'
+import ProjectImage from './ProjectImage'
 import './DepthCarousel.css'
 
 const clamp = (value, min, max) => Math.min(Math.max(value, min), max)
@@ -149,7 +150,7 @@ function DepthCarousel({ items, label, onExpand }) {
             tabIndex={active === index ? 0 : -1}
             onClick={() => onExpand(index)}
           >
-            <img src={item.poster || item.src} alt={item.alt} loading="lazy" decoding="async" draggable="false" />
+            <ProjectImage src={item.poster || item.src} alt={item.alt} loading="lazy" decoding="async" draggable="false" />
             <span className="depth-carousel-shade" aria-hidden="true" />
             {item.type === 'video' && <span className="depth-carousel-video-label" aria-hidden="true">▶ Play video</span>}
           </button>

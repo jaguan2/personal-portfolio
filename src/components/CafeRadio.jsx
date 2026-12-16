@@ -214,7 +214,7 @@ function CafeRadio() {
               </svg>
               <input id="cafe-radio-volume" type="range" min="0" max="100" step="1" value={volume} onChange={changeVolume} aria-valuetext={`${volume} percent`} title={`Volume: ${volume}%`} />
             </div>
-            <p className="radio-status radio-sr-only" role="status">{error ? 'Player unavailable' : ready ? playing ? 'Now playing' : 'Ready when you are' : 'Loading player...'}</p>
+            <p className="radio-status" role="status">{error ? 'Player unavailable' : ready ? playing ? 'Now playing' : 'Ready when you are' : 'Loading player…'}</p>
             {error && <p className="radio-error">{error} <button type="button" onClick={() => {
               if (!window.YT?.Player) document.getElementById('yt-iframe-api')?.remove()
               closeRef.current?.focus()

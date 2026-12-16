@@ -10,8 +10,6 @@ import OtherWorks from './components/OtherWorks'
 import Quote from './components/Quote'
 import Footer from './components/Footer'
 import ScrollProgress from './components/ScrollProgress'
-import SocialLinks from './components/SocialLinks'
-import CafeRadio from './components/CafeRadio'
 import SectionDivider from './components/SectionDivider'
 import './App.css'
 
@@ -129,8 +127,6 @@ function App() {
         <Quote />
       </main>
       <Footer />
-      <SocialLinks />
-      <CafeRadio />
     </>
   )
 }

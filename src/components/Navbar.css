@@ -188,6 +188,8 @@ nav {
   }
 }
 
+.nav-contact { display: none; }
+
 /* Phone — iPad portrait and below: show hamburger, convert nav to dropdown */
 @media (max-width: 768px) {
   nav {
@@ -212,6 +214,8 @@ nav {
     align-items: center;
     justify-content: center;
   }
+
+  .nav-contact { display: block; }
 
   /* Convert nav-links to dropdown */
   .nav-links {

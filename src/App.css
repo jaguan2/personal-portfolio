@@ -18,7 +18,7 @@
   --text: color-mix(in srgb, #2E2721, #DFD3C3 calc(var(--theme-progress) * 100%));
   --text-body: color-mix(in srgb, rgba(46, 31, 22, 0.88), #C9BDB0 calc(var(--theme-progress) * 100%));
   --text-muted: color-mix(in srgb, rgba(46, 39, 33, 0.78), #B7AA9D calc(var(--theme-progress) * 100%));
-  --text-subtle: color-mix(in srgb, rgba(46, 39, 33, 0.60), #A99B8C calc(var(--theme-progress) * 100%));
+  --text-subtle: color-mix(in srgb, rgba(46, 39, 33, 0.72), #A99B8C calc(var(--theme-progress) * 100%));
 
   /* Warm brown ramp — primary action / CTA color */
   --accent: color-mix(in srgb, #BA8F68, #BFA286 calc(var(--theme-progress) * 100%));
@@ -462,9 +462,12 @@ button:focus-visible {
 }
 
 /* Stronger focus on dark surfaces — cream outline reads on espresso */
-#footer a:focus-visible,
-.navbar nav:has(.nav-links.open) .menu-btn:focus-visible {
+#footer a:focus-visible {
   outline: 2px solid #FFFDF8;
+}
+
+.navbar nav:has(.nav-links.open) .menu-btn:focus-visible {
+  outline: 2px solid var(--leaf-strong);
 }
 
 /* Selection styling */
@@ -480,8 +483,8 @@ html, body {
 }
 
 /* Fix anchor scroll offset for fixed navbar */
-#header, #about, #experience, #skills, #projects {
-  scroll-margin-top: 100px;
+#header, #about, #experience, #skills, #projects, #other-works, #quote {
+  scroll-margin-top: 0;
 }
 
 /* === Unified responsive breakpoints: 1024 (tablet), 768 (phone), 480 (small phone) === */
@@ -496,6 +499,18 @@ html, body {
 
 /* Phone — iPhone, iPad portrait (≤768) */
 @media (max-width: 768px) {
+  /* Hide the page gutter while keeping touch, wheel, and keyboard scrolling. */
+  html, body {
+    scrollbar-width: none;
+  }
+
+  html::-webkit-scrollbar,
+  body::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+
   body {
     line-height: 1.5;
   }
@@ -504,10 +519,6 @@ html, body {
      transparent padding instead, so a min-height would stretch them into bars. */
   a, button:not(.dot):not(.media-dot) {
     min-height: 44px;
-  }
-
-  #header, #about, #experience, #skills, #projects {
-    scroll-margin-top: 80px;
   }
 
   .float-icon {
@@ -565,4 +576,9 @@ html, body {
   body::after {
     display: none;
   }
+}
+
+.container {
+  max-width: 1600px;
+  margin-inline: auto;
 }

@@ -20,6 +20,7 @@ import coffeeSprig from '../assets/coffee-sprig.svg'
 import leafLine from '../assets/leaf-line.svg'
 import sparkle from '../assets/sparkle.svg'
 import DepthCarousel from './DepthCarousel'
+import ProjectImage from './ProjectImage'
 import './Projects.css'
 
 const projects = [
@@ -165,7 +166,7 @@ function Projects() {
                     onClick={() => setLightbox({ gallery, index: 0 })}
                     aria-label={`Expand ${project.title} image`}
                   >
-                    <img src={gallery[0].src} alt={gallery[0].alt} loading="lazy" decoding="async" />
+                    <ProjectImage src={gallery[0].src} alt={gallery[0].alt} loading="lazy" decoding="async" />
                     <span className="media-expand-hint" aria-hidden="true"><ExpandIcon /></span>
                   </button>
                 )}
@@ -262,7 +263,7 @@ function Projects() {
                     <source src={shot.src} type={shot.mimeType || 'video/mp4'} />
                   </video>
                 ) : (
-                  <img src={shot.src} alt={shot.alt} decoding="async" />
+                  <ProjectImage src={shot.src} alt={shot.alt} decoding="async" retry />
                 )
               })()}
               {lightbox.gallery.length > 1 && (

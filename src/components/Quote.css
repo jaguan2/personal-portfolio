@@ -220,3 +220,46 @@
     gap: 12px;
   }
 }
+
+.quote-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.quote-controls button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid var(--leaf-border);
+  border-radius: 8px;
+  background: var(--surface-solid);
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.quote-controls .quote-today {
+  font-size: .78rem;
+}
+
+.quote-controls button:hover:not(:disabled) {
+  background: var(--leaf-soft);
+  border-color: var(--leaf-strong);
+}
+
+.quote-controls button:disabled {
+  opacity: .5;
+  cursor: default;
+}
+
+.quote-hint {
+  margin-top: 12px;
+  color: var(--text-muted);
+  font-size: .72rem;
+}

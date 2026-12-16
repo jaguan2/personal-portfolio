@@ -259,6 +259,12 @@ function Quote() {
           </div>
         </div>
       </blockquote>
+      <div className="quote-controls" role="group" aria-label="Browse daily quotes">
+        <button type="button" onClick={() => move(-1)} disabled={offset === -MAX_BACK} aria-label="Previous quote">←</button>
+        <button type="button" className="quote-today" onClick={() => setOffset(0)} disabled={offset === 0}>Back to today</button>
+        <button type="button" onClick={() => move(1)} disabled={offset === MAX_FORWARD} aria-label="Next quote">→</button>
+      </div>
+      <p className="quote-hint">Swipe or use the arrows to browse</p>
     </section>
   )
 }

@@ -49,6 +49,7 @@
 
 /* A slim horizontal player, with the same record repeated at a smaller scale. */
 .radio-panel {
+  z-index: 2;
   position: absolute;
   right: 0;
   bottom: calc(100% + 14px);
@@ -169,6 +170,7 @@
   border-radius: 4px;
 }
 
+.radio-status,
 .radio-error {
   grid-column: 1 / -1;
   margin-top: 8px;
@@ -196,12 +198,21 @@
   white-space: nowrap;
 }
 
-@media (max-width: 768px) {
-  .cafe-radio-widget {
+@media (max-width: 1100px) {
+  .cafe-radio-widget { position: relative; right: auto; bottom: auto; }
+  .cafe-radio-widget .radio-panel {
+    position: fixed;
+    left: max(14px, env(safe-area-inset-left));
     right: max(14px, env(safe-area-inset-right));
     bottom: max(14px, env(safe-area-inset-bottom));
+    width: auto;
+    max-width: 420px;
+    margin-left: auto;
+    max-height: calc(100dvh - 100px);
   }
+}
 
+@media (max-width: 768px) {
   .cafe-radio { width: 58px; height: 58px; }
   .radio-panel { width: min(340px, calc(100vw - 28px)); grid-template-columns: 44px minmax(0, 1fr) 44px; gap: 4px 10px; padding: 12px; }
   .radio-panel-record { width: 44px; height: 44px; }
