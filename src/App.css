@@ -233,7 +233,7 @@ html {
   scroll-behavior: smooth;
 }
 
-/* Change the palette atomically; one root snapshot handles the visible fade. */
+/* The cafe wave supplies the motion; commit every palette color together. */
 html.theme-switching,
 html.theme-switching *,
 html.theme-switching *::before,
@@ -241,31 +241,9 @@ html.theme-switching *::after {
   transition: none !important;
 }
 
-/* Keep an in-progress paper reveal intact when the theme is changed. */
+/* Preserve paper reveals while temporarily suppressing color transitions. */
 html.theme-switching .reveal.is-pending {
   transition: var(--reveal-transition, none) !important;
-}
-
-::view-transition {
-  pointer-events: none;
-}
-
-::view-transition-group(root) {
-  animation-duration: 260ms;
-}
-
-::view-transition-old(root) {
-  animation: none;
-}
-
-::view-transition-new(root) {
-  animation: themeFadeIn 260ms ease-out both;
-  mix-blend-mode: normal;
-}
-
-@keyframes themeFadeIn {
-  from { opacity: 0; }
-  to { opacity: 1; }
 }
 
 body {
