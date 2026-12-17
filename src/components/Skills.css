@@ -95,8 +95,7 @@
   column-gap: 24px;
 }
 
-/* Wrapper carries the masonry break + scroll-reveal so it doesn't
-   fight the card's own tilt transform */
+/* Keep each pinned card together in the masonry columns. */
 .skill-card-wrap {
   break-inside: avoid;
   -webkit-column-break-inside: avoid;

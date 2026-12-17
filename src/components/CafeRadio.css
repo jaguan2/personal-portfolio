@@ -16,6 +16,7 @@
 
 /* The vinyl itself is the button: no backing disc or tonearm. */
 .cafe-radio {
+  position: relative;
   display: block;
   width: 62px;
   height: 62px;
@@ -39,13 +40,65 @@
 
 .tt-vinyl { fill: #302E2B; stroke: rgba(255, 253, 248, 0.15); stroke-width: 0.5; }
 .tt-groove { fill: none; stroke: rgba(255, 253, 248, 0.12); stroke-width: 0.8; }
+.tt-sheen { fill: none; stroke: rgba(255, 253, 248, 0.35); stroke-width: 1.4; stroke-linecap: round; }
 .tt-label { fill: #F4EBDD; }
 .tt-mark { fill: #BA8F68; }
 .tt-hole { fill: #302E2B; }
-.tt-record { transform-box: view-box; transform-origin: 32px 32px; }
-.is-playing .tt-record { animation: vinylSpin 4s linear infinite; }
+.tt-record {
+  transform-box: view-box;
+  transform-origin: center;
+  animation: vinylSpin 4s linear infinite;
+  animation-play-state: paused;
+}
+.is-playing .tt-record { animation-play-state: running; }
 
 @keyframes vinylSpin { to { transform: rotate(360deg); } }
+
+.radio-playback-badge {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border: 1px solid rgba(208, 176, 141, 0.28);
+  border-radius: 50%;
+  background: #352C26;
+  color: #E4D8C9;
+  font-size: 14px;
+  line-height: 1;
+  pointer-events: none;
+}
+
+/* The player keeps its espresso palette in both site themes. */
+.radio-panel,
+.radio-feedback {
+  --surface-solid: #352C26;
+  --text: #E4D8C9;
+  --text-muted: #C0B2A4;
+  --text-subtle: #B4A496;
+  --accent-strong: #D0B08D;
+  --leaf: #D0B08D;
+  --leaf-soft: rgba(208, 176, 141, 0.12);
+  --border-subtle: rgba(208, 176, 141, 0.28);
+  color-scheme: dark;
+}
+
+.radio-feedback {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 14px);
+  width: min(280px, calc(100vw - 28px));
+  padding: 12px 14px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 6px;
+  background: var(--surface-solid);
+  color: var(--text);
+  box-shadow: var(--shadow);
+  font-size: 0.75rem;
+  line-height: 1.6;
+}
 
 /* A slim horizontal player, with the same record repeated at a smaller scale. */
 .radio-panel {
@@ -141,7 +194,6 @@
 }
 
 .radio-control:hover:not(:disabled) { background: var(--leaf-soft); color: var(--text); }
-.radio-play:disabled { opacity: 0.4; cursor: wait; }
 
 .radio-volume {
   grid-column: 2;
@@ -168,6 +220,81 @@
   outline: 2px solid var(--leaf);
   outline-offset: 3px;
   border-radius: 4px;
+}
+
+.radio-stations {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  margin-top: 8px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-subtle);
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}
+
+.radio-stations select,
+.radio-link-inputs input {
+  min-width: 0;
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 10px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 4px;
+  background: #2A231E;
+  color: var(--text);
+  font: inherit;
+  font-size: 0.8rem;
+}
+
+.radio-stations select:focus-visible,
+.radio-link-inputs input:focus-visible {
+  outline: 2px solid var(--leaf);
+  outline-offset: 2px;
+}
+
+.radio-link-form {
+  grid-column: 1 / -1;
+  margin-top: 8px;
+}
+
+.radio-link-form > label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}
+
+.radio-link-inputs {
+  display: flex;
+  gap: 8px;
+}
+
+.radio-link-inputs input::placeholder { color: var(--text-subtle); }
+
+.radio-link-inputs button {
+  min-width: 56px;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid var(--accent-strong);
+  border-radius: 4px;
+  background: var(--accent-strong);
+  color: #352C26;
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.radio-link-inputs button:hover { background: #E0C5A8; }
+
+.radio-link-error {
+  margin-top: 8px;
+  color: var(--text);
+  font-size: 0.75rem;
+  line-height: 1.5;
 }
 
 .radio-status,
@@ -200,6 +327,15 @@
 
 @media (max-width: 1100px) {
   .cafe-radio-widget { position: relative; right: auto; bottom: auto; }
+  .radio-feedback {
+    position: fixed;
+    left: 14px;
+    right: 14px;
+    bottom: max(14px, env(safe-area-inset-bottom));
+    width: auto;
+    max-width: 420px;
+    margin-left: auto;
+  }
   .cafe-radio-widget .radio-panel {
     position: fixed;
     left: max(14px, env(safe-area-inset-left));

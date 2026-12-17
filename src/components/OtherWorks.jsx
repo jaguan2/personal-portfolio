@@ -104,7 +104,7 @@ const menu = [
 
 const CoffeeCupIcon = () => (
   <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-    <path d="M8.5 2.6c-.5.7-.5 1.4 0 2.1M12 2.2c-.5.7-.5 1.4 0 2.1M15.5 2.6c-.5.7-.5 1.4 0 2.1" />
+    <path className="cafe-steam" d="M8.5 2.6c-.5.7-.5 1.4 0 2.1M12 2.2c-.5.7-.5 1.4 0 2.1M15.5 2.6c-.5.7-.5 1.4 0 2.1" />
     <path d="M3.5 8h13v4.5a5 5 0 0 1-5 5H8.5a5 5 0 0 1-5-5z" />
     <path d="M16.5 9.2h2.3a2.4 2.4 0 0 1 0 4.8h-2.3" />
     <path d="M3 20.5h14" />
@@ -115,14 +115,14 @@ const CoffeeCupIcon = () => (
 
 const DrinkLatte = () => (
   <svg viewBox="0 0 64 64" width="100%" height="100%" aria-hidden="true">
-    <path d="M27 13c-2.4-2.6 1.6-4.6-.8-7.2M37 13c-2.4-2.6 1.6-4.6-.8-7.2"
+    <path className="cafe-steam" d="M27 13c-2.4-2.6 1.6-4.6-.8-7.2M37 13c-2.4-2.6 1.6-4.6-.8-7.2"
       fill="none" stroke="#5C3D24" strokeWidth="2" strokeLinecap="round" opacity="0.45" />
     <ellipse cx="32" cy="53" rx="19" ry="3.6" fill="#5C3D24" opacity="0.16" />
     <path d="M17 24h30l-2.6 20.5a5 5 0 0 1-5 4.5H24.6a5 5 0 0 1-5-4.5L17 24z"
       fill="#FFFDF8" stroke="#5C3D24" strokeWidth="2.4" strokeLinejoin="round" />
     <ellipse cx="32" cy="24.5" rx="13" ry="3.4" fill="#7C4A28" />
     <ellipse cx="32" cy="24.5" rx="8" ry="2" fill="#C9A57C" opacity="0.7" />
-    <path d="M47 28h4.5a5.5 5.5 0 0 1 0 11H46"
+    <path className="drink-handle" d="M47 28h4.5a5.5 5.5 0 0 1 0 11H46"
       fill="none" stroke="#5C3D24" strokeWidth="2.4" strokeLinecap="round" />
   </svg>
 )
@@ -139,32 +139,32 @@ const DrinkColdBrew = () => (
     <rect x="25.5" y="27" width="8" height="8" rx="1.6" transform="rotate(14 29.5 31)" fill="#FFFDF8" opacity="0.45" />
     <rect x="32.5" y="33" width="7" height="7" rx="1.6" transform="rotate(-12 36 36.5)" fill="#FFFDF8" opacity="0.4" />
     {/* straw */}
-    <path d="M39 9 34 45" stroke="#4F6F52" strokeWidth="3" strokeLinecap="round" />
+    <path className="drink-straw" d="M39 9 34 45" stroke="#4F6F52" strokeWidth="3" strokeLinecap="round" />
   </svg>
 )
 
 const DrinkEspresso = () => (
   <svg viewBox="0 0 64 64" width="100%" height="100%" aria-hidden="true">
-    <path d="M28 18c-2-2.2 1.4-3.8-.6-6M36 18c-2-2.2 1.4-3.8-.6-6"
+    <path className="cafe-steam" d="M28 18c-2-2.2 1.4-3.8-.6-6M36 18c-2-2.2 1.4-3.8-.6-6"
       fill="none" stroke="#5C3D24" strokeWidth="1.8" strokeLinecap="round" opacity="0.4" />
     <ellipse cx="32" cy="49" rx="17" ry="3.4" fill="#5C3D24" opacity="0.15" />
-    <path d="M16 47.5h32" stroke="#5C3D24" strokeWidth="2" strokeLinecap="round" opacity="0.3" />
+    <path className="drink-saucer" d="M16 47.5h32" stroke="#5C3D24" strokeWidth="2" strokeLinecap="round" opacity="0.3" />
     <path d="M23 25h18v7a9 9 0 0 1-18 0z" fill="#FFFDF8" stroke="#5C3D24" strokeWidth="2.4" strokeLinejoin="round" />
     <ellipse cx="32" cy="25" rx="9" ry="2.4" fill="#5A3318" />
-    <path d="M41 27.5h3.5a4.2 4.2 0 0 1 0 8.4H41" fill="none" stroke="#5C3D24" strokeWidth="2.2" strokeLinecap="round" />
+    <path className="drink-handle" d="M41 27.5h3.5a4.2 4.2 0 0 1 0 8.4H41" fill="none" stroke="#5C3D24" strokeWidth="2.2" strokeLinecap="round" />
   </svg>
 )
 
 const DrinkMatcha = () => (
   <svg viewBox="0 0 64 64" width="100%" height="100%" aria-hidden="true">
-    <path d="M27 13c-2.4-2.6 1.6-4.6-.8-7.2M37 13c-2.4-2.6 1.6-4.6-.8-7.2"
+    <path className="cafe-steam" d="M27 13c-2.4-2.6 1.6-4.6-.8-7.2M37 13c-2.4-2.6 1.6-4.6-.8-7.2"
       fill="none" stroke="#4F6F52" strokeWidth="2" strokeLinecap="round" opacity="0.4" />
     <ellipse cx="32" cy="53" rx="19" ry="3.6" fill="#5C3D24" opacity="0.16" />
     <path d="M17 24h30l-2.6 20.5a5 5 0 0 1-5 4.5H24.6a5 5 0 0 1-5-4.5L17 24z"
       fill="#FFFDF8" stroke="#5C3D24" strokeWidth="2.4" strokeLinejoin="round" />
     <ellipse cx="32" cy="24.5" rx="13" ry="3.4" fill="#6F8A6C" />
     <ellipse cx="32" cy="24.5" rx="8" ry="2" fill="#A9C29E" opacity="0.8" />
-    <path d="M47 28h4.5a5.5 5.5 0 0 1 0 11H46"
+    <path className="drink-handle" d="M47 28h4.5a5.5 5.5 0 0 1 0 11H46"
       fill="none" stroke="#5C3D24" strokeWidth="2.4" strokeLinecap="round" />
   </svg>
 )

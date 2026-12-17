@@ -1,5 +1,4 @@
 import heroImage from '../assets/hero.jpg'
-import resumePdf from '../assets/Jason_Resume.pdf'
 import coffeeBranch from '../assets/coffee-branch.svg'
 import coffeeSprig from '../assets/coffee-sprig.svg'
 import leafLine from '../assets/leaf-line.svg'
@@ -34,10 +33,6 @@ function Header() {
               </h1>
               <p className="hero-focus">Full-Stack Developer</p>
               <p className="hero-quote">"Passion makes the impossible happen"</p>
-              <div className="hero-actions">
-                <a className="hero-action hero-action-primary" href="#projects">View my work <span aria-hidden="true">↘</span></a>
-                <a className="hero-action" href={resumePdf} download="Jason_Guan_Resume.pdf">Download resume</a>
-              </div>
             </div>
             <div className="header-image">
               <img className="hero-portrait" src={heroImage} alt="Jason Guan" />

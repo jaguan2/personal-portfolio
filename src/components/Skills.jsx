@@ -100,13 +100,12 @@ function Skills() {
       <div className="container">
         <h1>Skills</h1>
         <div className="skills-grid">
-          {skillsData.map((item, index) => {
+          {skillsData.map((item) => {
             const Icon = icons[item.icon]
             return (
               <div
                 key={item.category}
-                className="skill-card-wrap reveal"
-                style={{ '--reveal-delay': `${index * 80}ms` }}
+                className="skill-card-wrap"
               >
                 <div className="skill-card">
                 <div className="skill-card-head">

@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "test:radio": "node --test src/components/cafeRadioTracks.test.js",
     "preview": "vite preview",
     "screenshots": "node scripts/screenshots.mjs",
     "deploy": "gh-pages -d dist"

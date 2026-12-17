@@ -133,6 +133,17 @@ html[data-theme='dark'] #root :is(h1, h2) {
   color: var(--bg);
 }
 
+[data-theme='dark'] .cafe-steam {
+  stroke: #FFFDF8;
+  opacity: 0.9;
+}
+
+[data-theme='dark'] .project-link:hover .cafe-steam,
+[data-theme='dark'] .menu-item-link:hover .cafe-steam {
+  stroke: currentColor;
+  opacity: 1;
+}
+
 [data-theme='dark'] .skill-card {
   box-shadow: var(--shadow);
 }
@@ -222,12 +233,39 @@ html {
   scroll-behavior: smooth;
 }
 
-html.theme-shifting {
-  transition: --theme-progress 0.9s cubic-bezier(0.4, 0, 0.2, 1);
+/* Change the palette atomically; one root snapshot handles the visible fade. */
+html.theme-switching,
+html.theme-switching *,
+html.theme-switching *::before,
+html.theme-switching *::after {
+  transition: none !important;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  html.theme-shifting { transition: none; }
+/* Keep an in-progress paper reveal intact when the theme is changed. */
+html.theme-switching .reveal.is-pending {
+  transition: var(--reveal-transition, none) !important;
+}
+
+::view-transition {
+  pointer-events: none;
+}
+
+::view-transition-group(root) {
+  animation-duration: 260ms;
+}
+
+::view-transition-old(root) {
+  animation: none;
+}
+
+::view-transition-new(root) {
+  animation: themeFadeIn 260ms ease-out both;
+  mix-blend-mode: normal;
+}
+
+@keyframes themeFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
 }
 
 body {
@@ -392,20 +430,16 @@ html {
    long cards reached through anchor links. Only JS-armed blocks are masked. */
 @media (prefers-reduced-motion: no-preference) {
   .reveal.is-pending {
+    --reveal-transition: mask-size 600ms cubic-bezier(0.22, 1, 0.36, 1) var(--reveal-delay, 0s);
     mask-image: linear-gradient(#000, #000);
     mask-repeat: no-repeat;
     mask-position: left top;
     mask-size: 100% 0%;
-    transition: mask-size 600ms cubic-bezier(0.22, 1, 0.36, 1) var(--reveal-delay, 0s);
+    transition: var(--reveal-transition);
   }
 
-  .about-photo-board.reveal.is-pending,
-  .project-row.reveal.is-pending {
+  .about-photo-board.reveal.is-pending {
     mask-size: 0% 100%;
-  }
-
-  .project-row.reveal.is-pending:nth-child(even) {
-    mask-position: right top;
   }
 
   .reveal.is-pending.visible {
@@ -416,18 +450,9 @@ html {
 
 @media (prefers-reduced-motion: no-preference) and (max-width: 768px) {
   .reveal.is-pending {
-    transition-duration: 450ms;
-    transition-delay: 0s;
+    --reveal-transition: mask-size 450ms cubic-bezier(0.22, 1, 0.36, 1) 0s;
   }
 
-  /* Stacked phone layouts read naturally from top to bottom. */
-  .project-row.reveal.is-pending {
-    mask-size: 100% 0%;
-  }
-
-  .project-row.reveal.is-pending.visible {
-    mask-size: 100% 100%;
-  }
 }
 
 /* Skip-to-main-content link (WCAG 2.4.1 Bypass Blocks) */

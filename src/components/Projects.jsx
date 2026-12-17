@@ -77,7 +77,7 @@ const projects = [
 const CoffeeCupIcon = () => (
   <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
     {/* steam */}
-    <path d="M8.5 2.6c-.5.7-.5 1.4 0 2.1M12 2.2c-.5.7-.5 1.4 0 2.1M15.5 2.6c-.5.7-.5 1.4 0 2.1" />
+    <path className="cafe-steam" d="M8.5 2.6c-.5.7-.5 1.4 0 2.1M12 2.2c-.5.7-.5 1.4 0 2.1M15.5 2.6c-.5.7-.5 1.4 0 2.1" />
     {/* cup body */}
     <path d="M3.5 8h13v4.5a5 5 0 0 1-5 5H8.5a5 5 0 0 1-5-5z" />
     {/* handle */}
@@ -151,7 +151,7 @@ function Projects() {
           {projects.map((project) => {
             const gallery = galleryOf(project)
             return (
-            <article className="project-row reveal" key={project.id}>
+            <article className="project-row" key={project.id}>
               <div className="project-media">
                 {gallery.length > 1 ? (
                   <DepthCarousel

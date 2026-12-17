@@ -16,7 +16,7 @@ This project uses [React Bits](https://reactbits.dev/get-started/index) as a sou
 Current adaptations:
 
 - `DepthCarousel.jsx`: based on the React Bits DepthCarousel concept and customized for landscape project screenshots, the existing lightbox, and the café palette.
-- `Skills.jsx`: uses a custom pin-drop entrance inspired by React Bits' staggered BubbleMenu animation rather than embedding BubbleMenu itself.
+- `Skills.jsx`: displays pinned receipt cards immediately, without a scroll-reveal or staggered entrance animation.
 
 Animation dependency:
 
@@ -53,9 +53,11 @@ When considering another React Bits component:
 ## Existing Conventions
 
 - Global design tokens and shared reveal styles are in `src/App.css`.
+- Theme changes apply the entire palette in one update and use a single 260ms root view transition. Suppress individual component color transitions during the switch; preserve paper reveals. Use an immediate coordinated switch for reduced motion or browsers without view transitions. Do not reintroduce staggered palette fades or a delayed theme wave.
 - Honor the existing `.reveal` one-time entrance behavior unless a section owns a specialized GSAP entrance.
 - Do not combine `.reveal` transforms with another transform animation on the same element; use a wrapper or opt that section out of `.reveal`.
 - Project media must keep descriptive alt text and remain accessible through the lightbox by mouse and keyboard.
+- Clicking the cafe radio record starts music and opens its espresso-colored player. Keep playback, station selection, YouTube links, and volume controls inside that player; no separate settings button. Prepare YouTube after page load without autoplaying, reuse the player when switching tracks, and keep buffering bounded with retry feedback. Spin the vinyl only during confirmed playback and respect reduced motion.
 - Preserve unrelated working-tree changes.
 
 ## Shared agent toolkit
