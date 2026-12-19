@@ -1,5 +1,5 @@
-import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
-import { createPortal, flushSync } from 'react-dom'
+import { useCallback, useLayoutEffect, useRef, useState } from 'react'
+import { createPortal } from 'react-dom'
 import './ThemeToggle.css'
 
 function startCoffeeFlow(canvas, theme) {
@@ -58,17 +58,10 @@ function ThemeToggle() {
   const liquidRef = useRef(null)
   const canvasRef = useRef(null)
   const busyRef = useRef(false)
-  const paletteFrameRef = useRef(null)
 
   const applyTheme = useCallback((theme) => {
-    const root = document.documentElement
-    cancelAnimationFrame(paletteFrameRef.current)
-    root.classList.add('theme-switching')
-    // Commit the palette and switch together at the wave's crossing point.
-    flushSync(() => {
-      root.dataset.theme = theme
-      setDark(theme === 'dark')
-    })
+    document.documentElement.dataset.theme = theme
+    setDark(theme === 'dark')
     try {
       localStorage.setItem('theme', theme)
     } catch {
@@ -76,17 +69,6 @@ function ThemeToggle() {
     }
     const meta = document.querySelector('meta[name="theme-color"]')
     if (meta) meta.content = theme === 'dark' ? '#211B17' : '#2E271F'
-    paletteFrameRef.current = requestAnimationFrame(() => {
-      paletteFrameRef.current = requestAnimationFrame(() => {
-        root.classList.remove('theme-switching')
-        paletteFrameRef.current = null
-      })
-    })
-  }, [])
-
-  useEffect(() => () => {
-    cancelAnimationFrame(paletteFrameRef.current)
-    document.documentElement.classList.remove('theme-switching')
   }, [])
 
   useLayoutEffect(() => {
@@ -104,9 +86,6 @@ function ThemeToggle() {
 
     const pour = async () => {
       try {
-        // Fallback commits must also run outside the layout effect.
-        await Promise.resolve()
-        if (cancelled) return
         if (motion.matches) {
           applyTheme(wave)
           return

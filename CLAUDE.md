@@ -53,7 +53,7 @@ When considering another React Bits component:
 ## Existing Conventions
 
 - Global design tokens and shared reveal styles are in `src/App.css`.
-- Preserve the cafe wave when switching themes. Commit the entire palette and toggle state together at the wave's crossing point, briefly suppressing component color transitions while preserving paper reveals. Reduced motion and unsupported animation APIs switch immediately. Do not replace the wave with a page-wide view transition.
+- Preserve the original cafe wave shape, sizing, and timing. Reduced-motion users switch themes immediately.
 - Honor the existing `.reveal` one-time entrance behavior unless a section owns a specialized GSAP entrance.
 - Do not combine `.reveal` transforms with another transform animation on the same element; use a wrapper or opt that section out of `.reveal`.
 - Project media must keep descriptive alt text and remain accessible through the lightbox by mouse and keyboard.
