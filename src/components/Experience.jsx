@@ -25,7 +25,7 @@ const experiences = [
     title: 'Full-Stack Developer Lead',
     company: 'DefTechLink',
     location: 'Tampa, FL',
-    period: 'March 2025 – July 2026',
+    period: 'March 2025 – August 2026',
     details: [
       'Led full-stack development of two defense-tech SaaS platforms, building backend APIs and PostgreSQL databases to help companies discover government contracting opportunities.',
       'Built AWS Lambda and EventBridge pipelines processing 1,000+ contract notices daily, with automated scoring, tagging, and classification.',
